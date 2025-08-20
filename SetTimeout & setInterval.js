@@ -15,3 +15,4 @@ setTimeout(function () {
 
 setTimeout(myFunction, timeout );
 
+SVGAnimateTransformElement.arguments,.delay,.duration
